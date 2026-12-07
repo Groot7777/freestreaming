@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  color-scheme: light;
+  --background: #f3f6ed;
+  --foreground: #172b22;
+  --surface: #e7eee2;
+  --surface-foreground: #173327;
+  --sidebar: #eaf0e5;
+  --sidebar-foreground: #19372b;
+  --card: #fffef9;
+  --card-foreground: #172b22;
+  --popup: #fffef9;
+  --popup-foreground: #172b22;
+  --primary: #236a49;
+  --primary-foreground: #ffffff;
+  --secondary: #dce8d9;
+  --secondary-foreground: #234b36;
+  --accent: #88a96d;
+  --accent-foreground: #102a1d;
+  --muted: #e4ebdf;
+  --muted-foreground: #66776a;
+  --success: #2e7b52;
+  --success-foreground: #ffffff;
+  --error: #b94d42;
+  --error-foreground: #ffffff;
+  --warning: #a67a34;
+  --warning-foreground: #ffffff;
+  --info: #477b88;
+  --info-foreground: #ffffff;
+  --info-hover: #386c78;
+  --info-active: #2d5f6b;
+  --border: #d3dfd0;
+  --font-family-base: 'DM Sans', sans-serif;
+  --font-family-display: 'Bricolage Grotesque', sans-serif;
+  --font-family-monospace: 'IBM Plex Mono', monospace;
+  --font-family-cursive: 'Bricolage Grotesque', sans-serif;
+  --shadow: 0 1px 3px rgb(22 55 37 / 0.06);
+  --shadow-md: 0 12px 30px rgb(22 55 37 / 0.10);
+  --shadow-lg: 0 24px 60px rgb(22 55 37 / 0.15);
+  --shadow-focus: 0 0 0 2px #f3f6ed, 0 0 0 4px #236a49;
+  --radius-sm: 5px;
+  --radius: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-full: 9999px;
+  --animation-duration-fast: 120ms;
+  --animation-duration-normal: 220ms;
+  --animation-duration-slow: 420ms;
+  --chart-color-1: #236a49;
+  --chart-color-2: #88a96d;
+  --chart-color-3: #c19b63;
+  --chart-color-4: #477b88;
+  --chart-color-5: #8e9b78;
+  --forest: #153b2a;
+  --forest-deep: #102e21;
+  --leaf: #5d8b4e;
+  --mint: #e6f0df;
+  --paper: #fbfcf6;
+  --line: #d4dfd0;
+  --ink-soft: #44594a;
+  --ink-dim: #78877b;
+}
+
+.dark {}
